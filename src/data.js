@@ -107,6 +107,8 @@ import Proyek6 from "/assets/proyek/proyek6.jpg";
 import Proyek7 from "/assets/proyek/proyek7.jpg";
 import Proyek8 from "/assets/proyek/proyek8.jpg";
 import Proyek9 from "/assets/proyek/proyek9.jpg";
+import Proyek10 from "/assets/proyek/proyek10.jpg";
+import Proyek11 from "/assets/proyek/proyek11.jpg";
 
 
 export const listProyek = [
@@ -181,6 +183,22 @@ export const listProyek = [
     desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
     tools: ["NextJS", "TailwindCSS", "Framermotion"],
     dad: "1000",
+  },
+  {
+    id: 10,
+    gambar: Proyek10,
+    nama: "Personal project 10",
+    desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
+    tools: ["NextJS", "TailwindCSS", "Framermotion"],
+    dad: "1100",
+  },
+    {
+    id: 11,
+    gambar: Proyek11,
+    nama: "Personal project 11",
+    desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
+    tools: ["NextJS", "TailwindCSS", "Framermotion"],
+    dad: "1200",
   },
 
 ];
